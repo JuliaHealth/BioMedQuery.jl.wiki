@@ -1,7 +1,7 @@
-Welcome to the NLM.jl wiki!
 
-# NLM
-## Utilities to interact with databases/APIs provided by the National Library of Medicine (NLM)
+
+# Welcome to the NLM wiki
+## The NLM Julia package contains utilities to interact with databases/APIs provided by the National Library of Medicine (NLM)
 Supported databases/APIS include:
 
 - Entrez Programming Utilities (E-utilities)
